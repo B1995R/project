@@ -1,0 +1,21 @@
+﻿
+/*element here is the body so the below will style everything in the body*/
+body {
+    margin: 0; /*- removes space outside the body*/
+    padding: 0; /*-  removes space inside the body*/
+    background-image: url("images/hero-image.jpg"); /*paints the body box with an image*/
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top right;
+    background-attachment: fixed;
+    height: 100vh;
+}
+h1 {
+    
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size: 30px;
+    font-family: Calibri
+}
