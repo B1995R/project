@@ -3,7 +3,7 @@
 body {
     margin: 0; /*- removes space outside the body*/
     padding: 0; /*-  removes space inside the body*/
-    background-image: url("images/hero-image.jpg"); /*paints the body box with an image*/
+    background-image: url("./images/hero-image.jpg"); /*paints the body box with an image*/
     background-size: cover;
     background-repeat: no-repeat;
     background-size: cover;
